@@ -1,0 +1,69 @@
+/** Basic styling for the event calendar *\
+\
+body {\
+    font-family: Arial, sans-serif;\
+    margin: 0;\
+    padding: 0;\
+    background-color: #f4f4f4;\
+}\
+\
+.event-calendar {\
+    max-width: 900px;\
+    margin: 20px auto;\
+    border: 1px solid #cccccc;\
+    border-radius: 5px;\
+    overflow: hidden;\
+    background: white;\
+}\
+\
+.header {\
+    background: #007BFF;\
+    color: white;\
+    padding: 10px;\
+    text-align: center;\
+}\
+\
+.event-list {\
+    list-style: none;\
+    padding: 0;\
+}\
+\
+.event-list li {\
+    padding: 15px;\
+    border-bottom: 1px solid #cccccc;\
+}\
+\
+.event-list li:last-child {\
+    border-bottom: none;\
+}\
+\
+.event-title {\
+    font-size: 1.2em;\
+    font-weight: bold;\
+}\
+\
+.event-date {\
+    color: #999;\
+}\
+\
+.event-description {\
+    margin: 5px 0 0;\
+}\
+\
+.event-button {\
+    background-color: #007BFF;\
+    color: white;\
+    border: none;\
+    padding: 10px;\
+    border-radius: 5px;\
+    text-align: center;\
+} .event-button:hover {\
+    background-color: #0056b3;\
+}  \
+\
+/* Responsive styling */\
+@media (max-width: 600px) {\
+    .event-calendar {\
+        width: 100%;\
+    }\
+}
